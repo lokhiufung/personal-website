@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Fisher Lok is a quantitative developer and trading systems engineer working across AI, research infrastructure, and live algorithmic trading.">
+    <title>Fisher Lok — View-only Demo</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="data:,">
+
+<link rel="stylesheet" href="assets/css/site.css?v=sections-nav-2">
+</head>
+
+<body class="precision-console">
+<div class="scroll-progress" id="scrollProgress"></div>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Fisher Lok</div>
+            <ul class="nav-links">
+                <li class="mobile-optional-nav"><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="theme-toggle-slider" aria-hidden="true">
+                            <svg class="theme-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g class="theme-icon-sun">
+                                    <circle cx="12" cy="12" r="3.5"></circle>
+                                    <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7 7M17 17L19.1 19.1M19.1 4.9L17 7M7 17L4.9 19.1"></path>
+                                </g>
+                                <path class="theme-icon-moon" d="M19 15.4A7.5 7.5 0 0 1 8.6 5a7.5 7.5 0 1 0 10.4 10.4Z"></path>
+                            </svg>
+                        </span>
+                        <span class="visually-hidden" aria-hidden="true">☀️</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <section id="home" class="hero section">
+            <canvas class="ascii-circulation" aria-hidden="true"></canvas>
+            <button class="motion-toggle" type="button" aria-pressed="false">Pause motion</button>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <h1>Closing the loop<br>with agents.</h1>
+                    <div class="hero-intro">
+                        <p>I’m Fisher Lok. I build software for algorithmic and quantitative trading. Now, I’m building
+                            an agentic quantitative research system with my partners.</p>
+                        <p>Available for freelance — I build and stabilize Python trading systems on Interactive Brokers</p>
+                        <div class="hero-actions">
+                            <a class="cta-button" role="link" aria-disabled="true" title="View-only demo">Work with me</a>
+                            <button type="button" class="cta-button cta-button-secondary" data-scroll-target="#case-studies">See my work</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="case-studies" class="section case-studies" aria-labelledby="case-studies-title">
+            <div class="section-opening">
+                <canvas class="section-ascii" data-ascii="flow" aria-hidden="true"></canvas>
+                <div class="container section-introduction">
+                    <h2 id="case-studies-title">Case Studies<span aria-hidden="true">.</span></h2>
+                    <p>Real systems. Practical problems.<br>A closer look at what I can build for you.</p>
+                </div>
+            </div>
+            <div class="container case-list">
+                <article class="case-study">
+                    <div class="case-copy">
+                        <p class="case-service">Trading engine development</p>
+                        <h3>From research code<br>to a trading engine.</h3>
+                        <p>A strategy is only one part of a trading system. Connecting research to automated execution takes a different kind of engineering.</p>
+                        <dl class="case-facts">
+                            <div><dt>The problem</dt><dd>Move a quantitative strategy beyond the research environment.</dd></div>
+                            <div><dt>What I built</dt><dd>Alchemist: a Python and Ray-based distributed system that connects quantitative research with automated trading.</dd></div>
+                        </dl>
+                        <details class="case-details">
+                            <summary>Explore the case study<span aria-hidden="true"></span></summary>
+                            <div><p>Alchemist demonstrates the kind of infrastructure I can develop around your strategy: a distributed trading engine that bridges research and algorithmic execution.</p>
+                            <p>Have a strategy to implement? We can start with your research code, execution requirements, and existing setup.</p>
+                            <a href="https://github.com/lokhiufung/alchemist" target="_blank" rel="noopener noreferrer">Inspect the source on GitHub</a></div>
+                        </details>
+                    </div>
+                    <figure class="case-media">
+                        <img src="assets/images/project-alchemist.png" alt="Alchemist trading system architecture" loading="lazy" width="800" height="600">
+                        <figcaption><span>Alchemist</span><span>Python / Ray / Execution</span></figcaption>
+                    </figure>
+                </article>
+                <article class="case-study">
+                    <div class="case-copy">
+                        <p class="case-service">Research infrastructure</p>
+                        <h3>Better research starts<br>with usable data.</h3>
+                        <p>Before you can test a trading idea, you need to collect, clean, and organize the data behind it.</p>
+                        <dl class="case-facts">
+                            <div><dt>The problem</dt><dd>Prepare market data for quantitative trading research.</dd></div>
+                            <div><dt>What I built</dt><dd>A Python data pipeline covering collection, cleaning, and storage, giving research a dedicated data foundation.</dd></div>
+                        </dl>
+                        <details class="case-details">
+                            <summary>Explore the case study<span aria-hidden="true"></span></summary>
+                            <div><p>This project brings the steps before a backtest into one data workflow: collect the source data, clean it, and store it for research.</p>
+                            <p>For your project, the starting point is the data you need, the sources you use, and how your research consumes it.</p>
+                            <a href="https://github.com/lokhiufung/trading-data" target="_blank" rel="noopener noreferrer">Inspect the source on GitHub</a></div>
+                        </details>
+                    </div>
+                    <figure class="case-media">
+                        <img src="assets/images/project-trading-data.jpg" alt="Market data used in the quantitative research pipeline project" loading="lazy" width="800" height="600">
+                        <figcaption><span>Trading Data</span><span>Collect / Clean / Store</span></figcaption>
+                    </figure>
+                </article>
+            </div>
+        </section>
+        <section id="blog" class="section journal" aria-labelledby="blog-title">
+            <div class="section-opening">
+                <canvas class="section-ascii" data-ascii="wave" aria-hidden="true"></canvas>
+                <div class="container section-introduction">
+                    <h2 id="blog-title">Blog<span aria-hidden="true">.</span></h2>
+                    <p>Notes on markets, mathematics, and building.<br>Ideas worth exploring beyond the code.</p>
+                </div>
+            </div>
+            <div class="container journal-list">
+                <article class="journal-entry journal-featured">
+                    <div class="journal-meta"><span>Complexity / Mathematics</span><time datetime="2026-08-25">Aug 25, 2026</time></div>
+                    <div class="journal-copy"><h3><a href="../blog/why-the-world-can-look-simple-from-far-away.html">Why the World Can Look Simple From Far Away</a></h3>
+                    <p>Scaling laws, universality, and why neat patterns in markets, biology, and AI do not predict every detail.</p>
+                    <span class="journal-reading">12 min read</span></div>
+                    <a class="journal-arrow" href="../blog/why-the-world-can-look-simple-from-far-away.html" aria-label="Read Why the World Can Look Simple From Far Away"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                </article>
+                <article class="journal-entry">
+                    <div class="journal-meta"><span>Trading / Personal experience</span><time datetime="2023-12-16">Dec 16, 2023</time></div>
+                    <div class="journal-copy"><h3><a href="../blog/lessons-from-my-first-trading-journey.html">Can arbitrage make me rich?</a></h3>
+                    <p>Lessons from my first trading journey: cryptocurrency, software, and learning by building.</p><span class="journal-reading">10 min read</span></div>
+                    <a class="journal-arrow" href="../blog/lessons-from-my-first-trading-journey.html" aria-label="Read Can arbitrage make me rich?"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                </article>
+                <article class="journal-entry">
+                    <div class="journal-meta"><span>Mathematics / Interactive</span><time datetime="2025-11-20">Nov 20, 2025</time></div>
+                    <div class="journal-copy"><h3><a href="../blog/furstenbergs-proof.html">Infinity in a Finite Space</a></h3>
+                    <p>An interactive exploration of Furstenberg’s topological proof of the infinitude of primes.</p><span class="journal-reading">8 min read</span></div>
+                    <a class="journal-arrow" href="../blog/furstenbergs-proof.html" aria-label="Read Infinity in a Finite Space"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <script src="assets/js/site.js?v=sections-nav-2" defer></script>
+</body>
+
+</html>
