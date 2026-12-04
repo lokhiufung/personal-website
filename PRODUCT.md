@@ -20,7 +20,7 @@ Fisher is a quantitative developer who builds Python trading systems. His introd
 
 ## Operating Context
 
-The homepage opens with “I build trading systems.” Visitors can select “Work with me” to reach Contact or “See my work” to explore Case Studies. The three examples cover translating trading rules into software, recovering market data and reconciling orders after an IBKR disconnect, and running a futures bot across sessions on the trader’s own machine. Blog and Contact follow.
+The homepage opens with “I build trading systems.” Visitors can select “Request demo” to reach Contact. The three examples cover translating trading rules into software, recovering market data and reconciling orders after an IBKR disconnect, and running a futures bot across sessions on the trader’s own machine. Blog and Contact follow.
 
 ## Capabilities and Constraints
 

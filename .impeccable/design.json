@@ -625,7 +625,7 @@
       "kind": "button",
       "refersTo": "button-primary",
       "description": "The primary homepage action leads to Contact.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#contact\">Work with me</a>",
+      "html": "<a class=\"ds-btn-primary\" href=\"#contact\">Request demo</a>",
       "css": ".ds-btn-primary { display:inline-flex; min-height:46px; padding:0 20px; align-items:center; justify-content:center; border:1px solid #145cff; border-radius:12px; color:#fff; background:#145cff; font:700 13px/1 Manrope, sans-serif; text-decoration:none; transition:background-color 180ms ease, border-color 180ms ease, transform 180ms ease; } .ds-btn-primary:hover { border-color:#0049d8; background:#0049d8; transform:translateY(-1px); } .ds-btn-primary:focus-visible { outline:3px solid #0b55f5; outline-offset:4px; }"
     }
   ],

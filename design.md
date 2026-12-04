@@ -156,7 +156,7 @@ Use Manrope for headings, body copy, and navigation. JetBrains Mono identifies c
 
 ## Layout and components
 
-- **Hero.** Set “I build trading systems.” above the first-person introduction. Keep “Work with me” linked to Contact and “See my work” linked to Case Studies.
+- **Hero.** Set “I build trading systems.” above the first-person introduction. Keep “Request demo” linked to Contact.
 - **Case previews.** Three numbered cards pair a workflow thumbnail with the trading problem. Each links to its corresponding case. At 760px and below, use a horizontal snapping gallery with previous and next controls.
 - **Case details.** Alternate the placement of copy and diagrams on wide screens and stack them on mobile. Captions explain the sequence depicted and identify each image as a workflow illustration.
 - **Blog.** Separate articles with horizontal rules. Group subject and date beside the title, excerpt, reading time, and arrow link. On narrow screens, place metadata above the copy.
