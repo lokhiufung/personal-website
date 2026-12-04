@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">A full futures session on your own machine</title>
+<desc id="desc">The trader checks the monitor at the 6 PM New York open, sleeps from 11 PM to 7 AM while the bot runs, then watches again before the 5 PM close.</desc>
+<style>
+.night,.closed,.twilight{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.awake{animation:awake 23s step-end infinite}
+.sun{animation:daylight 23s ease-in-out infinite}
+.twilight{animation:shade 23s ease-in-out infinite}
+.night{animation:night 23s step-end infinite}
+.progress{animation:travel 23s linear infinite}
+.live{animation:live 23s step-end infinite}
+.closed{animation:close 23s step-end infinite}
+.prices{animation:update 11.5s linear infinite}
+}
+@keyframes shade{0%,60%,100%{opacity:0}22%,46%{opacity:1}}
+@keyframes daylight{0%,60%,100%{opacity:1}22%,46%{opacity:0}}
+@keyframes awake{0%,56.522%{opacity:1}21.739%{opacity:0}}
+@keyframes night{0%,56.522%{opacity:0}21.739%{opacity:1}}
+@keyframes travel{from{transform:translateX(0)}to{transform:translateX(552px)}}
+@keyframes live{0%{opacity:1}99%{opacity:0}}
+@keyframes close{0%{opacity:0}99%{opacity:1}}
+@keyframes update{to{transform:translateX(-160px)}}
+</style>
+<defs><linearGradient id="nightLight" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#939fb9"/><stop offset="1" stop-color="#677c9c"/></linearGradient><clipPath id="screen"><rect x="328" y="156" width="124" height="52"/></clipPath></defs>
+<rect width="640" height="480" rx="16" fill="#edf1f6"/>
+<g font-family="system-ui,sans-serif" fill="#192b42">
+<rect x="20" y="20" width="600" height="322" rx="15" fill="#dae6ee"/>
+<rect class="twilight" x="20" y="20" width="600" height="322" rx="15" fill="url(#nightLight)"/>
+<g transform="translate(49 39) scale(1.15)"><rect width="103" height="78" rx="8" fill="#b6daeb" stroke="#fff" stroke-width="4"/>
+<g class="sun" transform="translate(0 6)"><circle cx="69" cy="29" r="16" fill="#ffce60"/><g fill="none" stroke="#efad35" stroke-width="2" stroke-linecap="round"><path transform="rotate(0 69 29)" d="M69 9q-3-2 0-4t0-3"/><path transform="rotate(49 69 29)" d="M69 9q-3-2 0-4t0-3"/><path transform="rotate(99 69 29)" d="M69 9q-3-2 0-4t0-3"/><path transform="rotate(151 69 29)" d="M69 9q-3-2 0-4t0-3"/><path transform="rotate(203 69 29)" d="M69 9q-3-2 0-4t0-3"/><path transform="rotate(254 69 29)" d="M69 9q-3-2 0-4t0-3"/><path transform="rotate(306 69 29)" d="M69 9q-3-2 0-4t0-3"/></g></g>
+<g class="twilight"><rect width="103" height="78" rx="8" fill="#263753"/><path d="M76 12a20 20 0 1 0 10 30A21 21 0 0 1 76 12" fill="#ffe7aa"/><g fill="#fff3ce"><path transform="translate(17 19) scale(0.7)" d="M0-5Q1-1 4 0 1 1 0 5-1 1-4 0-1-1 0-5Z"/><path transform="translate(41 13) scale(0.5)" d="M0-5Q1-1 4 0 1 1 0 5-1 1-4 0-1-1 0-5Z"/><path transform="translate(31 44) scale(1)" d="M0-5Q1-1 4 0 1 1 0 5-1 1-4 0-1-1 0-5Z"/><path transform="translate(54 58) scale(0.65)" d="M0-5Q1-1 4 0 1 1 0 5-1 1-4 0-1-1 0-5Z"/></g></g></g>
+<!-- Bed and sleeping trader -->
+<g transform="translate(44 301) scale(1.1) translate(-44 -301)">
+<rect x="44" y="236" width="154" height="44" rx="10" fill="#eef3f7"/><rect x="50" y="232" width="44" height="13" rx="6" fill="white"/>
+<g class="night"><circle cx="76" cy="226" r="13" fill="#b98267"/><path d="M65 222q0-19 19-9l5 8" fill="#293445"/><text x="66" y="198" font-size="19">z Z</text></g>
+<path d="M94 245q11-21 34-19h52q18 0 18 19v29H94" fill="#709ca5"/><path d="M43 281h157m-152 0v20m147-20v20" fill="none" stroke="#566778" stroke-width="7"/>
+</g>
+<!-- Workstation and continuously scrolling chart -->
+<g transform="translate(18 0)">
+<rect x="314" y="112" width="154" height="110" rx="9" fill="#192b42"/><path d="M391 222v15m-23 0h46" stroke="#33475b" stroke-width="7"/>
+<g class="live"><circle cx="331" cy="135" r="4" fill="#85dfbd"/><text x="342" y="140" font-size="14" fill="#cbf0e5">Bot running</text></g>
+<text class="closed" x="329" y="140" font-size="15" fill="#fff">Session closed</text>
+<g clip-path="url(#screen)"><g class="prices"><polyline points="328,190 336,186 344,189 352,178 360,183 368,171 376,166 384,170 392,160 400,163 408,176 416,173 424,186 432,182 440,195 448,191 456,199 464,188 472,193 480,184 488,190 496,186 504,189 512,178 520,183 528,171 536,166 544,170 552,160 560,163 568,176 576,173 584,186 592,182 600,195 608,191 616,199 624,188 632,193 640,184 648,190" fill="none" stroke="#8de2c4" stroke-width="2"/><circle cx="352" cy="178" r="2.6" fill="#93f1cd"/><text x="352" y="192" text-anchor="middle" fill="#93f1cd" font-size="10" font-weight="700" stroke="#192b42" stroke-width="2.5" paint-order="stroke">BUY</text><circle cx="392" cy="160" r="2.6" fill="#ffc191"/><text x="392" y="175" text-anchor="middle" fill="#ffc191" font-size="10" font-weight="700" stroke="#192b42" stroke-width="2.5" paint-order="stroke">SELL</text><circle cx="512" cy="178" r="2.6" fill="#93f1cd"/><text x="512" y="192" text-anchor="middle" fill="#93f1cd" font-size="10" font-weight="700" stroke="#192b42" stroke-width="2.5" paint-order="stroke">BUY</text><circle cx="552" cy="160" r="2.6" fill="#ffc191"/><text x="552" y="175" text-anchor="middle" fill="#ffc191" font-size="10" font-weight="700" stroke="#192b42" stroke-width="2.5" paint-order="stroke">SELL</text></g></g>
+<path d="M275 244h232m-216 1v64m199-64v64" stroke="#586978" stroke-width="8"/>
+<g class="awake"><circle cx="271" cy="172" r="18" fill="#b98267"/><path d="M252 171q-3-31 27-20l10 14-17-3-12 13" fill="#293445"/>
+<path d="M269 199l-5 53 33 2 10 47" fill="none" stroke="#335376" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/><path d="M272 206l22 27 35 1" fill="none" stroke="#548398" stroke-width="12" stroke-linecap="round"/></g>
+</g>
+<text x="42" y="381" font-size="19" font-weight="650">Globex session</text><text x="596" y="381" text-anchor="end" font-size="16">New York time</text>
+<path d="M44 410h552" stroke="#adbdcb" stroke-width="5"/><path d="M164 410h192" stroke="#616a97" stroke-width="5"/>
+<g fill="#41556a"><circle cx="44" cy="410" r="4"/><circle cx="164" cy="410" r="4"/><circle cx="356" cy="410" r="4"/><circle cx="596" cy="410" r="4"/></g>
+<circle class="progress" cx="44" cy="410" r="8" fill="#225cab" stroke="#fff" stroke-width="2"/>
+<g font-size="15"><text x="41" y="444">6 PM · Open</text><text x="164" y="444">11 PM · Sleep</text><text x="356" y="444" text-anchor="middle">7 AM · Wake</text><text x="599" y="444" text-anchor="end">5 PM · Close</text></g></g></svg>

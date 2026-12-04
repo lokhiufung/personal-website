@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">From your idea to a running strategy</title>
+<desc id="desc">A trader describes a price crossing above 100. Fisher translates the idea into an illustrative rule script. His trading system reads the script and generates a buy order when the price crosses the threshold.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .idea, .translation, .execution { animation: reveal 10s ease-out infinite both; }
+  .translation { animation-name: reveal-script; }
+  .execution { animation-name: reveal-system; }
+  .price-line { stroke-dasharray: 1; animation: trace-price 10s linear infinite; }
+  .order { animation: place-order 10s ease-out infinite; }
+}
+@keyframes reveal {
+  0%,100% { opacity: 0; transform: translateY(5px); }
+  4%,96% { opacity: 1; transform: translateY(0); }
+}
+@keyframes reveal-script {
+  0%,20%,100% { opacity: 0; transform: translateY(5px); }
+  24%,96% { opacity: 1; transform: translateY(0); }
+}
+@keyframes reveal-system {
+  0%,40%,100% { opacity: 0; transform: translateY(5px); }
+  44%,96% { opacity: 1; transform: translateY(0); }
+}
+@keyframes trace-price { 0%,45% { stroke-dashoffset: 1; } 65%,100% { stroke-dashoffset: 0; } }
+@keyframes place-order { 0%,59% { opacity: 0; } 63%,100% { opacity: 1; } }
+</style>
+<rect width="640" height="480" rx="18" fill="#edf1f6"/>
+<g font-family="system-ui,sans-serif" fill="#18273a">
+<g class="idea">
+<circle cx="75" cy="73" r="23" fill="#d4e3fb" stroke="#315885" stroke-width="3"/>
+<path d="M52 71q2-31 29-21 15 5 17 20-16-1-24-12-6 11-22 13M36 131q3-35 38-35t40 35" fill="#315885"/>
+<path d="M148 28h442q14 0 14 14v67q0 14-14 14H148q-14 0-14-14V89l-18-12 18-6V42q0-14 14-14Z" fill="white"/>
+<text x="155" y="58" font-size="19" font-weight="650">Your idea</text>
+<text x="155" y="85" font-size="20">“Buy one contract when the price</text>
+<text x="155" y="111" font-size="20">crosses above 100.”</text>
+</g><g class="translation">
+<path d="M75 141v35m-7-8 7 8 7-8" fill="none" stroke="#53729a" stroke-width="3"/>
+<rect x="36" y="186" width="568" height="108" rx="12" fill="#192b42"/>
+<text x="57" y="217" fill="#cfdef4" font-size="19">I translate the idea into a rule script</text>
+<g class="script-lines" fill="#a5efdb" font-family="monospace" font-size="22"><text x="57" y="250">WHEN price CROSSES ABOVE 100</text><text x="57" y="278">THEN BUY 1 CONTRACT</text></g>
+</g><g class="execution"><path d="M75 300v42m-7-8 7 8 7-8" fill="none" stroke="#53729a" stroke-width="3"/>
+<rect x="36" y="352" width="568" height="106" rx="12" fill="white"/>
+<text x="56" y="384" font-size="19" font-weight="650">My trading system runs the script</text>
+<path d="M57 417h165" stroke="#9faec2" stroke-dasharray="4 4"/>
+<path class="price-line" pathLength="1" d="m57 439 35-7 28 4 38-19 42-18" stroke="#237b74" stroke-width="4" fill="none"/>
+<circle cx="158" cy="417" r="5" fill="#237b74"/>
+<text x="228" y="424" font-size="18">Crosses 100</text>
+<path d="M337 418h34m-7-6 7 6-7 6" fill="none" stroke="#53729a" stroke-width="2"/>
+<g class="order"><rect x="386" y="398" width="196" height="40" rx="8" fill="#d7efe8"/>
+<text x="484" y="424" text-anchor="middle" font-size="18" fill="#175a50">Buy order · 1 contract</text></g>
+</g></g></svg>

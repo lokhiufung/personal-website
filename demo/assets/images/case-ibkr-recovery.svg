@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">Recovering from an IBKR disconnect</title>
+<desc id="desc">A live price feed stops. Quotes go stale and order status is unknown. After reconnection, fresh ticks resume across a visible data gap. Restore subscriptions, verify timestamps, and reconcile orders, fills and positions before enabling trading.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+ .trace {stroke-dasharray:1; animation: stream 12s linear infinite}
+ .outage {animation: lost 12s infinite}
+ .resume {animation: reconnect 12s infinite}
+ .fresh {stroke-dasharray:1; animation: ticks 12s linear infinite}
+ .alert {animation: alarm 12s infinite}
+ .gateway {animation: gateway 12s infinite}
+ .feed {animation: reconnect 12s infinite}
+ .ticket {animation: verify 12s infinite}
+}
+@keyframes stream {0%{stroke-dashoffset:1} 24%,100%{stroke-dashoffset:0}}
+@keyframes lost {0%,24%{opacity:0} 28%,100%{opacity:1}}
+@keyframes reconnect {0%,49%{opacity:0} 53%,100%{opacity:1}}
+@keyframes ticks {0%,52%{stroke-dashoffset:1} 74%,100%{stroke-dashoffset:0}}
+@keyframes alarm {0%,23%,53%,100%{opacity:0} 26%,49%{opacity:1}}
+@keyframes gateway {0%,34%{opacity:0;transform:translateY(6px)} 39%,100%{opacity:1;transform:translateY(0)}}
+@keyframes verify {0%,66%{opacity:0} 70%,100%{opacity:1}}
+</style>
+<rect width="640" height="480" rx="18" fill="#edf1f6"/>
+<g font-family="system-ui,sans-serif" fill="#18273a">
+<rect x="20" y="20" width="600" height="236" rx="14" fill="#192b42"/>
+<text x="42" y="57" fill="#fff" font-size="23">IBKR price feed</text>
+<path d="M42 105h556M42 155h556M42 205h556" stroke="#394a60" fill="none"/>
+<path class="trace" pathLength="1" d="m42 197 27-14 23 8 31-33 22 9 24-21 23 11 24-29 20 8 17-15" fill="none" stroke="#a5efdb" stroke-width="4"/>
+<g class="outage"><rect x="253" y="81" width="103" height="137" fill="#f2ae62" opacity=".12"/><path d="M253 81v137" stroke="#f2ae62" stroke-dasharray="4 5"/><text x="305" y="174" text-anchor="middle" font-size="17" fill="#ffd39f">No ticks</text></g>
+<g class="resume"><path class="fresh" pathLength="1" d="m356 151 26-14 21 9 24-23 22 7 22-20 26 8 24-19 23 9 25-23 27 6" fill="none" stroke="#a5efdb" stroke-width="4"/><text x="356" y="241" font-size="17" fill="#a5efdb">Feed restored</text></g>
+<g class="alert"><rect x="305" y="30" width="291" height="43" rx="10" fill="#a32336"/><text x="450" y="59" text-anchor="middle" fill="white" font-size="21">🚨 Connection lost</text></g>
+<g text-anchor="middle" font-size="20" font-weight="600">
+<g class="gateway">
+<rect x="20" y="275" width="192" height="176" rx="15" fill="white"/>
+<g fill="none" stroke="#315885" stroke-width="4" stroke-linejoin="round"><rect x="43" y="324" width="46" height="32" rx="4"/><path d="M66 356v9m-13 0h26m12-24h40m-8-7 8 7-8 7"/><rect x="140" y="309" width="46" height="60" rx="6"/><path d="M147 323h31m-31 11h31"/></g>
+<circle cx="173" cy="355" r="4" fill="#19836b"/><text x="116" y="418">Reconnect</text></g>
+<g class="feed">
+<rect x="224" y="275" width="192" height="176" rx="15" fill="white"/>
+<rect x="250" y="307" width="140" height="71" rx="9" fill="#192b42"/>
+<path d="M260 350h25l9-9 7 6m12-4 11-13 10 17 12-24 9 12h20" fill="none" stroke="#a5efdb" stroke-width="4"/><circle cx="375" cy="335" r="5" fill="#a5efdb"/>
+<text x="320" y="418">Resubscribe</text></g>
+<g class="ticket">
+<rect x="428" y="275" width="192" height="176" rx="15" fill="white"/>
+<path d="M486 301h60l14 14v65l-9-4-9 4-9-4-9 4-9-4-9 4-10-4-10 4Z" fill="#e7eef8" stroke="#315885" stroke-width="3"/>
+<path d="M498 321h39m-39 12h29m-29 12h19" stroke="#7792b5" stroke-width="3"/>
+<circle cx="555" cy="359" r="19" fill="#19735e"/><path d="m545 359 7 7 13-15" fill="none" stroke="white" stroke-width="4"/>
+<text x="524" y="418">Check fills</text></g></g></g></svg>

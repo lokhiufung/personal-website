@@ -61,6 +61,41 @@
     }
 
     function init() {
+        const previews = document.querySelector('.case-index');
+        if (previews) {
+            const cards = Array.from(previews.children);
+            const previous = document.querySelector('[data-preview="previous"]');
+            const nextButton = document.querySelector('[data-preview="next"]');
+            function updatePreviewFade() {
+                const track = previews.getBoundingClientRect();
+                previous.hidden = previews.scrollLeft <= 1;
+                nextButton.hidden = previews.scrollLeft >= previews.scrollWidth - previews.clientWidth - 1;
+                const boundsList = cards.map(card => card.getBoundingClientRect());
+                boundsList.forEach((bounds, index) => {
+                    const visible = Math.min(track.right, bounds.right) - Math.max(track.left, bounds.left);
+                    cards[index].classList.toggle('peek-left', bounds.left < track.left - 1);
+                    const peek = visible > 0 && visible < bounds.width - 1 ? visible : 0;
+                    cards[index].style.setProperty('--preview-peek', peek + 'px');
+                    cards[index].style.setProperty('--preview-fade', peek ? 1 - peek / bounds.width : 0);
+                });
+            }
+            previews.addEventListener('scroll', updatePreviewFade, { passive: true });
+            new ResizeObserver(updatePreviewFade).observe(previews);
+            updatePreviewFade();
+            document.querySelectorAll('[data-preview]').forEach(button => {
+                button.addEventListener('click', () => {
+                    const max = previews.scrollWidth - previews.clientWidth;
+                    const positions = cards.map(card => clamp(
+                        card.offsetLeft - cards[0].offsetLeft - (previews.clientWidth - card.offsetWidth) / 2,
+                        0, max
+                    ));
+                    const current = positions.reduce((best, position, i) =>
+                        Math.abs(position - previews.scrollLeft) < Math.abs(positions[best] - previews.scrollLeft) ? i : best, 0);
+                    const next = clamp(current + (button === previous ? -1 : 1), 0, cards.length - 1);
+                    previews.scrollTo({ left: positions[next], behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+                });
+            });
+        }
         initCirculation();
         initSectionAscii();
         const body = document.body;
