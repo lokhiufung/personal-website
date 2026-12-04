@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const { getActiveHref, getNavigationOffset } = require('../demo/assets/js/site.js');
+const { getActiveHref, getNavigationOffset } = require('../assets/js/homepage.js');
 const sections = [
     { href: '#home', top: 0 },
     { href: '#case-studies', top: 900 },
