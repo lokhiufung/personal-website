@@ -5,6 +5,6 @@ const root = new URL('../', import.meta.url);
 const output = new URL('public/', root);
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output, { recursive: true });
-for (const path of ['index.html', 'assets', 'blog', 'resume', 'services']) {
+for (const path of ['index.html', 'assets', 'blog', 'resume']) {
   cpSync(fileURLToPath(new URL(path, root)), fileURLToPath(new URL(path, output)), { recursive: true });
 }
