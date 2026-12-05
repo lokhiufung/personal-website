@@ -16,6 +16,8 @@
     </script>
 
     <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/homepage.css?v=blog-navigation">
+    <script src="../assets/js/homepage.js" defer></script>
     <!-- VexFlow for Sheet Music Rendering -->
     <script src="https://cdn.jsdelivr.net/npm/vexflow@4.2.5/build/cjs/vexflow.js"></script>
     <!-- Tone.js for Audio Synthesis -->
@@ -162,18 +164,34 @@
 </head>
 
 <body>
-    <div class="scroll-progress" id="scrollProgress"></div>
-    <nav>
-        <div class="nav-container">
-            <div class="logo">Fisher Lok</div>
-            <ul class="nav-links">
-                <li><a href="../index.html#home" class="nav-link">Home</a></li>
-                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
-                <li><a href="../index.html#blog" class="nav-link active">Blog</a></li>
-                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <div class="precision-console blog-navigation">
+        <div class="scroll-progress" id="scrollProgress"></div>
+        <nav>
+            <div class="nav-container">
+                <div class="logo">Fisher Lok</div>
+                <ul class="nav-links">
+                    <li class="mobile-optional-nav"><a href="../index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="../index.html#case-studies" class="nav-link">Case Studies</a></li>
+                    <li><a href="../index.html#blog" class="nav-link active" aria-current="location">Blog</a></li>
+                    <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                            <span class="theme-toggle-slider" aria-hidden="true">
+                                <svg class="theme-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g class="theme-icon-sun">
+                                        <circle cx="12" cy="12" r="3.5"></circle>
+                                        <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7 7M17 17L19.1 19.1M19.1 4.9L17 7M7 17L4.9 19.1"></path>
+                                    </g>
+                                    <path class="theme-icon-moon" d="M19 15.4A7.5 7.5 0 0 1 8.6 5a7.5 7.5 0 1 0 10.4 10.4Z"></path>
+                                </svg>
+                            </span>
+                            <span class="visually-hidden" aria-hidden="true">☀️</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
     <main>
         <section class="section">
             <div class="container">
@@ -283,22 +301,6 @@
     </footer>
 
     <script src="../assets/js/chopin.js"></script>
-    <script>
-        // Scroll progress bar (reused from main)
-        window.addEventListener("scroll", function () {
-            var e = document.getElementById("scrollProgress");
-            var t = document.body.scrollTop || document.documentElement.scrollTop;
-            var n = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            var a = t / n * 100;
-            e.style.width = a + "%";
-        });
-
-        // Nav background
-        window.addEventListener("scroll", function () {
-            var n = document.querySelector("nav");
-            window.scrollY > 50 ? n.classList.add("scrolled") : n.classList.remove("scrolled");
-        });
-    </script>
 </body>
 
 </html>

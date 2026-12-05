@@ -24,7 +24,7 @@ html {
     scroll-padding-top: 72px;
 }
 
-body.precision-console {
+.precision-console {
     --canvas: #f5f7fa;
     --surface: #ffffff;
     --surface-subtle: #edf1f6;
@@ -46,6 +46,15 @@ body.precision-console {
     --font-display: "Manrope", "Helvetica Neue", sans-serif;
     --font-body: "Manrope", "Helvetica Neue", sans-serif;
     --font-data: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+.blog-navigation {
+    display: contents;
+    font: 16px/1.65 var(--font-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+body.precision-console {
     min-width: 320px;
     margin: 0;
     overflow-x: hidden;
@@ -1191,7 +1200,8 @@ body.precision-console {
 
 .precision-console footer p { margin: 0; }
 
-.precision-console.dark-mode {
+.precision-console.dark-mode,
+.dark-mode .blog-navigation {
     --canvas: #080c13;
     --surface: #0d141f;
     --surface-subtle: #141e2c;
