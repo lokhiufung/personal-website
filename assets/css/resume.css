@@ -41,24 +41,15 @@
 .resume-page .resume-contact-button {
     display: inline-flex;
     min-height: 46px;
-    padding: 0 20px;
     align-items: center;
-    justify-content: center;
-    border: 1px solid var(--accent);
-    border-radius: 12px;
-    color: var(--accent-ink);
-    background: var(--accent);
+    color: var(--accent);
     font-size: 13px;
     font-weight: 700;
-    text-align: center;
-    text-decoration: none;
-    transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+    text-underline-offset: 0.28em;
 }
 
 .resume-page .resume-contact-button:hover {
-    border-color: var(--accent-strong);
-    background: var(--accent-strong);
-    transform: translateY(-1px);
+    color: var(--accent-strong);
 }
 
 .resume-page .resume-contact-button:focus-visible {
@@ -511,71 +502,37 @@
         display: none !important;
     }
 
-    .resume-page .resume-shell {
-        width: 100%;
-        padding: 0;
-    }
+    .resume-page .resume-hero-actions { display: none; }
 
-    .resume-page .resume-hero {
-        grid-template-columns: 1.1fr 0.72fr;
-        gap: 30px;
-        padding: 0 0 18px;
-    }
+    .resume-page .resume-shell { width: 100%; padding: 0; }
+    .resume-page .resume-hero { display: block; padding: 0 0 10pt; }
+    .resume-page .resume-hero h1 { font-size: 30pt; }
+    .resume-page .resume-role { margin: 4pt 0; }
+    .resume-page .resume-summary { max-width: none; font-size: 11pt; line-height: 1.45; }
 
-    .resume-page .resume-hero h1 {
-        font-size: 48px;
-    }
-
-    .resume-page .resume-role,
-    .resume-page .resume-section-heading > span,
-    .resume-page .resume-entry-heading > span {
-        font-size: 8px;
-    }
-
-    .resume-page .resume-summary {
-        font-size: 10px;
-    }
-
-    .resume-page .resume-layout {
-        grid-template-columns: 190px minmax(0, 1fr);
-        gap: 28px;
-        padding: 20px 0 0;
-    }
-
+    .resume-page .resume-layout { display: block; padding: 0; }
     .resume-page .resume-sidebar {
-        display: block;
-        padding-right: 18px;
+        display: grid;
+        grid-template-columns: 1fr 1.65fr 1fr;
+        gap: 14pt;
+        padding: 10pt 0;
+        border: 0;
     }
+    .resume-page .resume-side-section + .resume-side-section { margin: 0; padding: 0; border: 0; }
+    .resume-page .resume-side-section h2 { margin: 0 0 3pt; font-size: 9pt; }
+    .resume-page .resume-clean-list, .resume-page .resume-skill-list,
+    .resume-page .education-item p { font-size: 9pt; line-height: 1.35; }
+    .resume-page .resume-sidebar li + li { margin-top: 2pt; }
+    .resume-page .education-item h3 { font-size: 11pt; }
 
-    .resume-page .resume-side-section + .resume-side-section,
-    .resume-page .resume-entry + .resume-entry {
-        margin-top: 14px;
-        padding-top: 14px;
-    }
-
-    .resume-page .resume-entry {
-        padding-bottom: 14px;
-    }
-
-    .resume-page .resume-section-heading {
-        margin-bottom: 10px;
-        padding-bottom: 5px;
-    }
-
-    .resume-page .resume-entry-heading h3 {
-        font-size: 11px;
-    }
-
-    .resume-page .resume-company {
-        margin: 2px 0 5px;
-        font-size: 8px;
-    }
-
-    .resume-page .resume-entry li + li {
-        margin-top: 2px;
-    }
-
-    .resume-page .resume-tags {
-        margin-top: 6px;
-    }
+    .resume-page .resume-section-heading { margin: 4pt 0 0; padding-bottom: 5pt; }
+    .resume-page .resume-section-heading h2 { font-size: 18pt; }
+    .resume-page .resume-entry { padding: 13pt 0; break-inside: avoid; }
+    .resume-page .resume-entry-heading h3 { max-width: none; font-size: 13pt; }
+    .resume-page .resume-entry-heading > span { white-space: nowrap; font-size: 9pt; }
+    .resume-page .resume-company { max-width: none; margin: 4pt 0; font-size: 10pt; }
+    .resume-page .resume-entry ul { max-width: none; font-size: 11pt; line-height: 1.45; }
+    .resume-page .resume-entry li + li { margin-top: 3pt; }
+    .resume-page .resume-tags { gap: 4pt; margin-top: 7pt; }
+    .resume-page .resume-tags span { padding: 1pt 5pt; font: 500 9pt/1.4 var(--font-body); text-transform: none; letter-spacing: normal; }
 }
