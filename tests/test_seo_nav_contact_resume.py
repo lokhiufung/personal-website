@@ -164,19 +164,19 @@ class SeoNavContactResumeContract(unittest.TestCase):
         heading = bridge.find_all(tag="div", cls="resume-entry-heading")[0]
         self.assertEqual(
             heading.find_all(tag="h3")[0].text,
-            "Co-Founder & Independent Quantitative Developer",
+            "Founding Quantitative Engineer",
         )
         self.assertEqual(
             bridge.find_all(tag="p", cls="resume-company")[0].text,
-            "Early-stage algorithmic trading ventures and proprietary systematic trading infrastructure.",
+            "Algorithmic Trading Ventures (PFund.ai & Systematic Futures R&D)",
         )
         bullets = [li.text for li in bridge.find_all(tag="li")]
         self.assertEqual(
             bullets,
             [
-                "Co-founded early-stage algorithmic trading projects (including PFund.ai and a systematic futures collaboration), translating trading concepts into testable Python systems.",
-                "Designed and built automated trading infrastructure, historical market data pipelines, and databases from scratch.",
-                "Delivered a live mean-reversion trading strategy from prototype to paper and live deployment in rapid iterations, and began prototyping LLM-assisted strategy discovery workflows.",
+                "Delivered a mean-reversion trading strategy from concept to live capital in 2 weeks (1 week to paper trading, 1 week to live) by running tight MVP deployment loops driven by daily live execution feedback.",
+                "Replaced ad-hoc discretionary analysis with reproducible quantitative research by architecting automated historical market-data ingestion pipelines, structured time-series databases, and a modular Python trading framework from scratch.",
+                "Converted discretionary futures trading rules into deterministic software across co-founder collaborations, standardizing signal formalization, backtest validation, and order lifecycle handling.",
             ],
         )
         tags = [
@@ -185,7 +185,7 @@ class SeoNavContactResumeContract(unittest.TestCase):
         ]
         self.assertEqual(
             tags,
-            ["Python", "Futures", "Data pipelines", "Automated trading", "LLM workflows"],
+            ["Python", "Market Data Pipelines", "Time-Series DB", "Systematic Futures", "Rapid Prototyping"],
         )
 
 
