@@ -100,6 +100,7 @@ class ResumeIntegrationContract(unittest.TestCase):
         source, _ = parse(RESUME)
         for phrase in (
             "Jun 2025–Present",
+            "Jun 2023–May 2025",
             "Oct 2022–May 2023",
             "Jun 2021–Jul 2022",
             "Jun 2019–Jul 2021",
